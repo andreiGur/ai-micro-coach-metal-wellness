@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "AI Micro-Coach",
+    "slug": "ai-micro-coach",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "_comment_icon": "Create a 1024x1024px icon.png in assets folder (temporarily disabled)",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#E8F5E9"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aimicrocoach.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E8F5E9"
+      },
+      "package": "com.aimicrocoach.app",
+      "permissions": [
+        "NOTIFICATIONS"
+      ]
+    },
+    "web": {
+    },
+    "plugins": [
+      "./app.plugin.js"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    }
+  }
+}
+
